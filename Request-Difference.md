@@ -1,5 +1,3 @@
-# Request Difference
-
 **Description:** _The actor request to know the difference between the current temperature where he is now, against the current temperature where he was yesterday_
 
 **Actor:** _The application owner_
