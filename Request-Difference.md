@@ -2,11 +2,11 @@
 The actor request to know the difference between the current temperature where he is now, against the current temperature where he was yesterday
 
 **Actor:**  
-_primary_  
-The application owner  
-_secondary_  
-database
-web service
+primary  
+_The application owner_  
+secondary  
+_database_
+_web service_
 
 **Basic Flow:**  
 The Actor opens the app prompting a request for the temperature for the actors current location. Once received, the system compares that temperature to the temperature where the actor was 24 hours ago. The difference is displayed to the actor in either Fahrenheit or Celsius.  The Actor's current city is also shown.  
