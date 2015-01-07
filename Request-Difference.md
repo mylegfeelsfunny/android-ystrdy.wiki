@@ -8,6 +8,7 @@ The Actor opens the app prompting a request for the temperature for the actors c
 **Alternate Flows:**  
 1. The same request was made less than an hour ago  
 2. There is no weather information from yesterday  
+3. Web Service Error
 
 **Exception Flows:**
 1. There is no internet  
