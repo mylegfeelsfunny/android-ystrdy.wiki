@@ -1,7 +1,7 @@
 **Description:**  
 The actor request to know the difference between the current temperature where he is now, against the current temperature where he was yesterday
 
-**Actor:**  
+**Actors:**  
 Primary:  
 _The application owner_  
 
