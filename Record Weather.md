@@ -1,8 +1,13 @@
 **Description:**  
 The temperature at the current location will be saved hourly.
 
-**Actor:**  
-The application
+**Actors:**  
+Primary:  
+_The application_  
+
+Secondary:  
+_database_  
+_web service_  
 
 **Basic Flow:**  
 An hourly alarm will trigger the actor to request the current temperature for its location. Once received, a record for the time and temperature will be saved
