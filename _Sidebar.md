@@ -1,3 +1,3 @@
-[Request Weather Use Case](https://github.com/hatebyte/android-ystrdy/wiki/Request-Weather-Use-Case)
-[Domain Objects](https://github.com/hatebyte/android-ystrdy/wiki/Domain-Objects)
-[Analysis Model](https://github.com/hatebyte/android-ystrdy/wiki/Analysis-Model)
+[Request Weather Use Case](https://github.com/hatebyte/android-ystrdy/wiki/Request-Weather-Use-Case)  
+[Domain Objects](https://github.com/hatebyte/android-ystrdy/wiki/Domain-Objects)  
+[Analysis Model](https://github.com/hatebyte/android-ystrdy/wiki/Analysis-Model)  
