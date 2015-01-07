@@ -5,9 +5,8 @@ The actor saves the current location's temperature hourly.
 Primary:  
 _The application_  
 
-
 **Basic Flow:**  
-An hourly alarm will trigger the actor to request the current temperature for its location. Once received, a record for the time and temperature will be saved
+An hourly alarm will triggered the actor to request the current temperature for its location. Once received, a record for the time and temperature will be saved
 
 **Alternate Flows:**  
 1. Web Service Error
