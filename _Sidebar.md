@@ -1,6 +1,6 @@
 ### Use Case
-[Difference Request](https://github.com/hatebyte/android-ystrdy/wiki/Difference-Request)  
-[Weather Recording](https://github.com/hatebyte/android-ystrdy/wiki/Weather-Recording)  
+[Request Difference](https://github.com/hatebyte/android-ystrdy/wiki/Request-Difference)  
+[Recording Weather](https://github.com/hatebyte/android-ystrdy/wiki/Recording-Weather)  
 ### Domain Objects
 [Domain Objects](https://github.com/hatebyte/android-ystrdy/wiki/Domain-Objects)  
 ### Analysis Model
