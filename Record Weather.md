@@ -1,5 +1,5 @@
 **Description:**  
-The temperature at the current location will be saved hourly.
+The actor saves the current location's temperature hourly.
 
 **Actors:**  
 Primary:  
