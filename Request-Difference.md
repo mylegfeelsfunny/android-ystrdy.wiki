@@ -3,7 +3,7 @@ The actor request to know the difference between the current temperature where h
 
 **Actor:**  
 _primary_  
-The application owner
+The application owner  
 _secondary_  
 database
 web service
