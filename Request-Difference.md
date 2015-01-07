@@ -5,12 +5,12 @@
 **Actor:** _The application owner_
 
 **Basic Flow:** 
-1. Weather Requester opens the app and the most recent weather difference between that day at that location and the previous day's location is displayed to the Requester in either F or C.  The Requester's current city is also shown.
+1. The Actor opens the app prompting a request for the temperature for the actors current location. Once received, the system compares that temperature to the temperature where the actor was 24 hours ago. The difference is displayed to the actor in either Fahrenheit or Celsius.  The Actor's current city is also shown.
 
 **Alternate Flows:**  
 1. The same request was made less than an hour ago
 2. There is no weather information from yesterday.
 
 **Exception Flows:**
-1. There is not internet
-
+1. There is no internet
+2. The location cannot be determined.
