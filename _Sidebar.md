@@ -1,4 +1,4 @@
-### Use Cases
+###[Use Cases](https://github.com/hatebyte/android-ystrdy/wiki/Use-Cases)
 [Request Difference](https://github.com/hatebyte/android-ystrdy/wiki/Request-Difference)  
 [Record Weather](https://github.com/hatebyte/android-ystrdy/wiki/Record-Weather)  
 ### Domain Objects
