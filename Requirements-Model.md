@@ -1,3 +1,8 @@
+###Actors  
+**Primary:** The app user
+**Secondary:** The app 
+
+
 ###Use Cases  
 [Request Difference](https://github.com/hatebyte/android-ystrdy/wiki/Request-Difference)  
 The actor request to know the difference between the current temperature where he is now, against the current temperature where he was yesterday
