@@ -14,6 +14,6 @@ The Actor opens the app prompting a request for the temperature for the actors c
 2. There is no weather information from yesterday  
 3. Web Service Error
 
-**Exception Flows:**
+**Exception Flows:**  
 1. There is no internet  
 2. The location cannot be determined  
