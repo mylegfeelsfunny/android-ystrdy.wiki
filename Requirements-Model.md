@@ -16,8 +16,15 @@ The actor saves the current location's temperature hourly.
 [Domain Objects](https://github.com/hatebyte/android-ystrdy/wiki/Domain-Objects)  
 
 ### Interface Descriptions  
-Current Difference  
-Yesterday Data  
-Fetch Current Temperature  
+**Current Difference**  
+**Yesterday Data**  
+**Fetch Current Temperature**  
+
+
+
+
+
+
+
 
 
