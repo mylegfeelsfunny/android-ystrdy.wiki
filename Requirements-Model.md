@@ -25,7 +25,8 @@ Record Weather
 **Single Screen**  
 • Temperature Difference from yesterday  
 • City currently in  
-_Maybe_  
+<br />
+_Nice to have_  
 _• City actor was in yesterday_  
 _• Temperature from yesterday_  
 
