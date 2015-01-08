@@ -14,7 +14,9 @@ The actor saves the current location's temperature hourly.
 
 
 ### Domain Object Model
-[Domain Objects](https://github.com/hatebyte/android-ystrdy/wiki/Domain-Objects)  
+![](http://i.imgur.com/ho0kN3c.jpg?1)  
+
+![](http://i.imgur.com/txt9z7X.jpg?1)  
 
 ### Interface Descriptions  
 **Current Difference**  
