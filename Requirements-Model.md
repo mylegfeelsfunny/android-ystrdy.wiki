@@ -15,7 +15,7 @@ The actor saves the current location's temperature hourly.
 
 ### Domain Object Model  
 Request Difference  
-![](http://i.imgur.com/ho0kN3c.jpg?1)  
+![](http://i.imgur.com/YZS8vai.jpg?1)  
 
 Record Weather  
 ![](http://i.imgur.com/txt9z7X.jpg?1)  
