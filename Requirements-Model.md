@@ -23,11 +23,11 @@ Record Weather
 
 ### Interface Descriptions  
 **Single Screen**  
-• Temperature Difference from yesterday
-• City currently in
-_Maybe_
-_• City actor was in yesterday_
-_• Temperature from yesterday_
+• Temperature Difference from yesterday  
+• City currently in  
+_Maybe_  
+_• City actor was in yesterday_  
+_• Temperature from yesterday_  
 
 
 
