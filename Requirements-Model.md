@@ -1,5 +1,5 @@
 ###Actors  
-**Primary:** The app user
+**Primary:** The app user  
 **Secondary:** The app 
 
 
