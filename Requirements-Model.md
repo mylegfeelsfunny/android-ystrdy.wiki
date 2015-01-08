@@ -22,9 +22,13 @@ Record Weather
 
 
 ### Interface Descriptions  
-**Current Difference**  
-**Yesterday Data**  
-**Fetch Current Temperature**  
+**Single Screen**  
+• Temperature Difference from yesterday
+• City currently in
+_Maybe_
+_• City actor was in yesterday_
+_• Temperature from yesterday_
+
 
 
 
