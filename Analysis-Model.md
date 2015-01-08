@@ -1,7 +1,6 @@
 ###Entity Objects  
 
 **WeatherRecord**  
-
 location  
 date  
 temperature  
