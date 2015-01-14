@@ -22,15 +22,7 @@ Record Weather
 
 
 ### Interface Descriptions  
-**Single Screen**  
-• Temperature Difference from yesterday  
-• City currently in  
-<br />
-_Nice to have_  
-_• City actor was in yesterday_  
-_• Temperature from yesterday_  
-
-
+![](http://i.imgur.com/9prqark.jpg?1)  
 
 
 
