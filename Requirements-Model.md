@@ -22,7 +22,7 @@ Record Weather
 
 
 ### Interface Descriptions  
-![](http://i.imgur.com/T6dLAQK.jpg?1)  
+![](http://i.imgur.com/tghPOp7.jpg?1)  
 
 
 
