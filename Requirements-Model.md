@@ -1,7 +1,5 @@
 ###Actors  
-**Primary:** The app user  
-**Secondary:** The app 
-
+**Primary:** The application  
 
 ###Use Cases  
 [Request Difference](https://github.com/hatebyte/android-ystrdy/wiki/Request-Difference)  
