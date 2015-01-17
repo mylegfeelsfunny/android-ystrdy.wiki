@@ -10,10 +10,10 @@ id
 [Entity Objects](https://github.com/hatebyte/android-ystrdy/wiki/Entity-Objects)  
 
 ###Interface Objects  
-***Difference***  
-![](http://i.imgur.com/4YNQcd7.jpg?1)  
+####Difference   
+ ![](http://i.imgur.com/4YNQcd7.jpg?1)  
 <br/>
-***Alarm***  
+####Alarm    
 ![](http://i.imgur.com/4iJYzVC.jpg?1)  
 
 ###Control Objects  
