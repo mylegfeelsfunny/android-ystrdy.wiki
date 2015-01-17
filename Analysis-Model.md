@@ -10,7 +10,8 @@ id
 [Entity Objects](https://github.com/hatebyte/android-ystrdy/wiki/Entity-Objects)  
 
 ###Interface Objects  
-[Interface Objects](https://github.com/hatebyte/android-ystrdy/wiki/Interface-Objects)  
+![](http://i.imgur.com/4YNQcd7.jpg?1)  
+![](http://i.imgur.com/4iJYzVC.jpg?1)  
 
 ###Control Objects  
 [Control Objects](https://github.com/hatebyte/android-ystrdy/wiki/Control-Objects)  
