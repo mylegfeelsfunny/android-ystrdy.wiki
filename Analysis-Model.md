@@ -1,13 +1,11 @@
 ###Entity Objects  
-
+![](http://i.imgur.com/c7eZlas.jpg?1)  
 **WeatherRecord**  
 location  
 date  
 temperature  
 cityName  
 id  
-
-[Entity Objects](https://github.com/hatebyte/android-ystrdy/wiki/Entity-Objects)  
 
 ###Interface Objects  
 ####Difference   
