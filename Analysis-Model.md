@@ -30,5 +30,5 @@ yesterdayTemperature
 **Alarm**    
 ![](http://i.imgur.com/sFrDLuS.jpg?1)  
 
-###Control Objects  
-[Control Objects](https://github.com/hatebyte/android-ystrdy/wiki/Control-Objects)  
+###Control Objects    
+![](http://i.imgur.com/vWzbNK1.jpg?1)  
