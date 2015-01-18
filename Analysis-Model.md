@@ -7,6 +7,21 @@ temperature
 cityName  
 id  
 
+**DifferenceRequest**  
+location
+date  
+
+**DifferenceRequest**  
+difference
+currentCityName  
+currentTemperature
+yesterdayCityName  
+yesterdayTemperature
+
+**Location**  
+latitude  
+longitude  
+
 ###Interface Objects  
 **Difference**   
 ![](http://i.imgur.com/W2RmokH.jpg?1)  
