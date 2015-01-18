@@ -7,20 +7,21 @@ temperature
 cityName  
 id  
 
+**Location**  
+latitude  
+longitude  
+
 **DifferenceRequest**  
 location
 date  
 
-**DifferenceRequest**  
+**DifferenceResponse**  
 difference
 currentCityName  
 currentTemperature
 yesterdayCityName  
 yesterdayTemperature
 
-**Location**  
-latitude  
-longitude  
 
 ###Interface Objects  
 **Difference**   
